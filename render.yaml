@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: quick-cup-site
+    runtime: static
+    repo: https://github.com/YOUR-USERNAME/YOUR-REPO
+    branch: main
+    buildCommand: ""
+    staticPublishPath: .
+    autoDeploy: true
